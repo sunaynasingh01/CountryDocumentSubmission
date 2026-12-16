@@ -84,8 +84,8 @@ The test project currently covers password hashing and authenticated identity cl
 
 ## Database and files
 - SQLite database: `CountryDocument.Api/CountryDocument.db` (local development data).
-- Uploaded files: `CountryDocument.Api/UploadedDocuments/` (ignored from source control).
 - Migrations are applied at startup using `Database.Migrate()`. Back up the SQLite database before upgrading an existing local database.
+- GitHub does not preview SQLite files; download the file and open it using DB Browser for SQLite.
 
 ## Important trade-offs
 - SQLite and local disk keep the exercise simple and runnable on Windows; they are not a horizontally scalable production storage design.

@@ -1,8 +1,11 @@
+# Build output
 **/bin/
 **/obj/
+
+# Visual Studio
 .vs/
 *.user
+
+# SQLite temporary files
 *.db-shm
 *.db-wal
-CountryDocument.Api/UploadedDocuments/*
-!CountryDocument.Api/UploadedDocuments/.gitkeep

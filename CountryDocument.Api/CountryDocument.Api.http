@@ -1,0 +1,25 @@
+@baseUrl = https://localhost:7225
+@token = paste-access-token-here
+
+### Login as India Editor
+POST {{baseUrl}}/api/Auth/login
+Content-Type: application/json
+
+{
+  "email": "india.editor@example.com",
+  "password": "Demo@123"
+}
+
+### Create a draft (replace token after login)
+POST {{baseUrl}}/api/Submissions
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "India Country Decision - Demo",
+  "countryId": 1
+}
+
+### List reviewers in your own country
+GET {{baseUrl}}/api/countries/1/reviewers
+Authorization: Bearer {{token}}

@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.db-shm
+*.db-wal
+CountryDocument.Api/UploadedDocuments/*
+!CountryDocument.Api/UploadedDocuments/.gitkeep
